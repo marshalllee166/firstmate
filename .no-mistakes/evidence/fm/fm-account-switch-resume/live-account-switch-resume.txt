@@ -1,0 +1,14 @@
+Session aaae42bd-7236-4c01-a0c9-8b494e6639c5 transcript tagged with accountUuid of another account; current login unchanged.
+===== before-fix (lib: /var/folders/n8/nvxzgh314ln5mdmklgxthxlh0000gn/T//fm-lab.MYYJ1w/prefix-bin)
+[before-fix] resume turn rc=1
+[before-fix] result:
+{"is_error":true,"subtype":"error_during_execution","result":null,"errors":["Failed to resume session: This session was started with another account, and this run would send its history using <current-account>. To continue where it started, run claude auth login with that account, then resume it. To continue on the current sign-in, add --allow-account-switch (same session) or --fork-session (a copy). If you can't change the command, run claude --resume aaae42bd-7236-4c01-a0c9-8b494e6639c5 in a terminal to continue there in a copy, which has a new id."]}
+[before-fix] stderr:
+Failed to resume session: This session was started with another account, and this run would send its history using <current-account>. To continue where it started, run claude auth login with that account, then resume it. To continue on the current sign-in, add --allow-account-switch (same session) or --fork-session (a copy). If you can't change the command, run claude --resume aaae42bd-7236-4c01-a0c9-8b494e6639c5 in a terminal to continue there in a copy, which has a new id.
+[before-fix] argv flags: arg=--resume
+===== after-fix (lib: ~/.no-mistakes/worktrees/198f735ce63b/01M9HRJ4PAMJDPVPWGV5754HN5/bin)
+[after-fix] resume turn rc=0
+[after-fix] result:
+{"is_error":false,"subtype":"success","result":"PELICAN-42","errors":null}
+[after-fix] stderr:
+[after-fix] argv flags: arg=--resume arg=--allow-account-switch

@@ -1,0 +1,17 @@
+turn1 rc=0
+turn2 rc=0
+session=3b1c393d-b222-40a5-a34c-d25aed054a57
+== result 1
+{"is_error":false,"subtype":"success","session_id":"3b1c393d-b222-40a5-a34c-d25aed054a57","result":"noted."}
+== stderr 1
+== result 2
+{"is_error":false,"subtype":"success","session_id":"3b1c393d-b222-40a5-a34c-d25aed054a57","result":"PELICAN-42"}
+== stderr 2
+### argv recorded (prompt text args included)
+--- call ---
+arg=--model
+arg=--session-id
+--- call ---
+arg=--model
+arg=--resume
+arg=--allow-account-switch
